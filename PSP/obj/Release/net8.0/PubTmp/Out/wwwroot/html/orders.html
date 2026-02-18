@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HireLine - поиск новых струдников</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/orders.css">
+</head>
+<body>
+    <div id="header"></div>
+
+    <main>
+        <div class="container">
+            <div class="head-content">
+                <h2>Заявок (<span id="total-tasks">5</span>)</h2>
+            </div>
+            <div class="main-content">
+                <div class="order-content" id="tasks-content"></div>
+
+                <div class="sidebar">
+                    <div class="task-sidebar">
+                        <button class="task-apply-btn">Создать заявку</button>
+                    </div>
+
+                    <div class="filter-sidebar">
+                        <h3>Фильтры</h3>
+                        <label for="search">Поиск</label>
+                        <div class="search-container">
+                            <input id="search" type="text" placeholder="Поиск" autocomplete="off" />
+                            <div id="search-suggestions" class="suggestions"></div>
+                        </div>
+
+                        <label for="category">Сфера профессии</label>
+                        <select id="category">
+                            <option value="">Все категории</option>
+                            <option value="1">Бухалтерия и финансы</option>
+                            <option value="2">IT-сфера</option>
+                            <option value="3">Медиа, журналистика и искусство</option>
+                            <option value="4">Администрирование и инфраструктура</option>
+                            <option value="5">Производство</option>
+                            <option value="6">Компьютерная графика и дизайн</option>
+                            <option value="7">Маркетинг и связи с общественностью</option>
+                            <option value="8">Управление персоналом</option>
+                            <option value="9">Аналитика и хранение данных</option>
+                            <option value="10">Психология и коучинг </option>
+                            <option value="11">Продажи и сопровождение клиентов</option>
+                            <option value="12">Строительство и инженерия</option>
+                            <option value="13">Юриспруденция</option>
+                            <option value="14">Косметология и здоровье</option>
+                            <option value="15">Управление и бизнес</option>
+                            <option value="16">Транспортная и складская логистика</option>
+                            <option value="17">Наука и образование</option>
+                            <option value="18">Розничная торговля</option>
+                            <option value="19">Сфера обслуживания</option>
+                            <option value="20">Другое</option>
+                        </select>
+
+                        <label for="isBudgetNegotiable">Зарплата обсуждаемая</label>
+                        <select id="isBudgetNegotiable">
+                            <option value="">Все категории</option>
+                            <option value="true">Да</option>
+                            <option value="false">Нет</option>
+                        </select>
+
+                        <label for="minPrice">Минимальная зарплата</label>
+                        <input id="minPrice" type="number" placeholder="От" />
+
+                        <label for="maxPrice">Максимальная зарплата</label>
+                        <input id="maxPrice" type="number" placeholder="До" />
+
+                        <button class="apply-btn" id="apply-filters">Применить</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination">
+                <button id="prev-page" disabled><i class="fas fa-arrow-left"></i> Предыдущая</button>
+                <span>Страница <span id="current-page">1</span> из <span id="total-pages">1</span></span>
+                <button id="next-page">Следующая <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <div class="overlay"></div>
+        <div class="task-details" id="task-details">
+            <h4>Информация о заявке</h4>
+            <p id="task-info">Выберите заявку, чтобы увидеть подробности.</p>
+            <button class="apply-btn">Откликнуться</button>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+    <script type="module" src="/js/header_footer.js"></script>
+    <script type="module" src="/js/order.js"></script>
+    <script type="module" src="/js/order_form.js"></script>
+    <script>
+        // Ожидание полной загрузки DOM перед запуском скрипта
+        document.addEventListener('DOMContentLoaded', function () {
+
+            // Получение ссылок на элементы интерфейса
+            const applyBtn = document.getElementById('apply-filters');
+            const prevBtn = document.getElementById('prev-page');
+            const nextBtn = document.getElementById('next-page');
+            const contentDiv = document.getElementById('tasks-content');
+            const totalTasksSpan = document.getElementById('total-tasks');
+            const currentPageSpan = document.getElementById('current-page');
+            const totalPagesSpan = document.getElementById('total-pages');
+            const taskDetails = document.getElementById('task-details');
+            const overlay = document.querySelector('.overlay');
+            const searchInput = document.getElementById('search');
+            const closeBtn = document.getElementById('close-btn');
+            const suggestionsDiv = document.getElementById('search-suggestions');
+
+            let currentPage = 1;
+            const pageSize = 5;
+
+            // Загрузка всех названий задач (для автоподсказок поиска или других нужд)
+            function loadAllTaskTitles() {
+                fetch('/api/tasks/titles')
+                    .then(response => response.json())
+                    .then(titles => {
+                        allTaskTitles = titles;
+                    })
+                    .catch(error => console.error('Ошибка загрузки названий задач:', error));
+            }
+
+            // Загрузка задач с сервера с учетом текущих фильтров и страницы
+            function loadTasks(page = 1) {
+                const search = searchInput.value;
+                const categoryId = document.getElementById('category').value;
+                const minPrice = document.getElementById('minPrice').value;
+                const maxPrice = document.getElementById('maxPrice').value;
+                const isBudgetNegotiable = document.getElementById('isBudgetNegotiable').value;
+
+                // Формирование параметров запроса
+                const params = new URLSearchParams();
+                if (search) params.append('query', search);
+                if (categoryId) params.append('categoryId', categoryId);
+                if (minPrice) params.append('minPrice', minPrice);
+                if (maxPrice) params.append('maxPrice', maxPrice);
+                if (isBudgetNegotiable) params.append('isBudgetNegotiable', isBudgetNegotiable);
+                params.append('page', page);
+                params.append('pageSize', pageSize);
+
+                // Отправка запроса и отрисовка полученных задач
+                fetch(`/api/tasks?${params.toString()}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        contentDiv.innerHTML = ''; // Очищаем предыдущий контент
+
+                        // Обход всех задач и отрисовка карточек
+                        data.tasks.forEach(task => {
+                            const shortDescription = task.description.length > 200
+                                ? task.description.substring(0, 200) + "..."
+                                : task.description;
+                            const taskCard = document.createElement('div');
+                            taskCard.className = 'task-card';
+                            taskCard.dataset.taskId = task.id; // Сохраняем ID заявки
+                            taskCard.innerHTML = `
+                                    <div class="info">
+                                        <h2>${task.title}</h2>
+                                        <div class="skills">
+                                            ${task.userTaskKeySkills.map(utks => `<span>${utks.keySkill.name}</span>`).join('')}
+                                        </div>
+                                    </div>
+                                    <hr />
+                                    <div class="description-list">
+                                        ${shortDescription}
+                                    </div>
+                                    <div class="card-footer">
+                                        <div class="price">
+                                            <i class="fas fa-wallet"></i>
+                                            <span>${task.paymentType === 2 ? 'Договорная' : `${task.minPrice ? `от ${task.minPrice}` : ''} ${task.maxPrice ? `до ${task.maxPrice}` : ''} рублей в месяц`}</span>
+                                        </div>
+                                    </div>
+                                `;
+                            contentDiv.appendChild(taskCard);
+                        });
+
+                        // Обновляем информацию о количестве задач и страницах
+                        totalTasksSpan.textContent = data.totalCount;
+                        const totalPages = Math.ceil(data.totalCount / pageSize);
+                        totalPagesSpan.textContent = totalPages;
+                        currentPageSpan.textContent = page;
+                        currentPage = page;
+
+                        // Управляем доступностью кнопок переключения страниц
+                        prevBtn.disabled = page === 1;
+                        nextBtn.disabled = page === totalPages;
+
+                        // Добавляем обработчики кликов на карточки
+                        addTaskCardListeners();
+                    })
+                    .catch(error => console.error('Ошибка загрузки заявок:', error));
+            }
+
+            // Обработка автодополнения в поле поиска
+            searchInput.addEventListener('input', () => {
+                const query = searchInput.value.trim().toLowerCase();
+                suggestionsDiv.innerHTML = '';
+
+                if (query.length > 0) {
+                    // Фильтруем и отображаем первые 5 подсказок по введённому запросу
+                    const filteredTitles = allTaskTitles
+                        .filter(title => title.toLowerCase().includes(query))
+                        .slice(0, 5); // Ограничиваем до 5 подсказок
+
+                    filteredTitles.forEach(title => {
+                        const suggestion = document.createElement('div');
+                        suggestion.className = 'suggestion-item';
+                        suggestion.textContent = title;
+
+                        // При клике на подсказку — подставляем её в поле и загружаем задачи
+                        suggestion.addEventListener('click', () => {
+                            searchInput.value = title;
+                            suggestionsDiv.innerHTML = '';
+                            loadTasks(1); // Обновляем список заявок при выборе
+                        });
+                        suggestionsDiv.appendChild(suggestion);
+                    });
+
+                    // Показываем или скрываем блок с подсказками
+                    suggestionsDiv.style.display = filteredTitles.length > 0 ? 'block' : 'none';
+                } else {
+                    suggestionsDiv.style.display = 'none';
+                }
+            });
+
+            // Закрываем список подсказок при клике вне поля поиска
+            document.addEventListener('click', (e) => {
+                if (!searchInput.contains(e.target) && !suggestionsDiv.contains(e.target)) {
+                    suggestionsDiv.style.display = 'none';
+                }
+            });
+
+            // Обработка кликов по карточкам задач
+            function addTaskCardListeners() {
+                const taskCards = document.querySelectorAll('.task-card');
+                taskCards.forEach(card => {
+                    card.addEventListener('click', () => {
+                        const taskId = card.dataset.taskId;
+
+                        // Загружаем подробную информацию о задаче по её ID
+                        fetch(`/api/tasks/${taskId}`)
+                            .then(response => {
+                                if (!response.ok) throw new Error('Заявка не найдена');
+                                return response.json();
+                            })  
+                            .then(task => {
+                                console.log('Полученные данные заявки:', task);
+
+                                // Подготавливаем данные к отображению
+                                const skills = task.userTaskKeySkills && Array.isArray(task.userTaskKeySkills)
+                                    ? task.userTaskKeySkills.map(utks => `<span>${utks.keySkill.name}</span>`).join(' ')
+                                    : '<span>Навыки не указаны</span>';
+                                const startDate = task.startDate ? new Date(task.startDate).toLocaleDateString() : 'Не указано';
+                                const endDate = task.endDate ? new Date(task.endDate).toLocaleDateString() : 'Не указано';
+                                const paymentType = task.paymentType !== undefined ? task.paymentType : 0;
+
+                                // Выводим подробности задачи в соответствующий блок
+                                taskDetails.innerHTML = `
+                                    <button class="close-btn" id="close-btn">×</button>
+                                    <div class="task-full">
+                                        <div class="info">
+                                            <h2>${task.title || 'Без названия'}</h2>
+                                            <div class="skills">${skills}</div>
+                                        </div>
+                                        <hr />
+                                        <h3>Опыт работы</h3>
+                                        <div class="description">
+                                            <p>${task.description}</p>
+                                        </div>
+                                        <hr />
+                                            <div class="price">
+                                            <i class="fas fa-wallet"></i>
+                                            <span>${paymentType === 2 ? 'Договорная' : `${task.minPrice ? `от ${task.minPrice}` : ''} ${task.maxPrice ? `до ${task.maxPrice}` : ''} рублей в месяц`}</span>
+                                        </div>
+                                        <div class="budget">
+                                            <i class="fas fa-check-circle" style="color: #e04848;"></i>
+                                            <span>${task.isBudgetNegotiable ? 'Зарплату обсуждаемая' : 'Зарплату не обсуждаемая'}</span>
+                                        </div>
+                                        <hr />
+                                        <div class="dates">
+                                            <div class="date-item">
+                                                <span><i class="fas fa-calendar-alt"></i> Дата рождения</span> ${startDate}
+                                            </div>
+                                            <div class="date-item">
+                                                <span><i class="fas fa-calendar-alt"></i> Дата получения образования</span> ${endDate}
+                                            </div>
+                                        </div>
+                                        <hr />
+                                        <button class="apply-btn">Откликнуться</button>
+                                    </div>
+                                `;
+
+                                // Показываем подробности выбранной задачи в модальном окне
+                                taskDetails.classList.add('active');
+                                overlay.classList.add('active');
+
+                                // Обновляем обработчик кнопки закрытия для нового контента
+                                document.getElementById('close-btn').addEventListener('click', closeTaskDetails);
+                            })
+                            .catch(error => {
+                                // Обработка ошибки при загрузке данных задачи
+                                console.error('Ошибка загрузки задачи:', error);
+                                taskDetails.innerHTML = `
+                                        <button class="close-btn" id="close-btn">×</button>
+                                        <h4>Ошибка</h4>
+                                        <p>Не удалось загрузить задачу.</p>
+                                    `;
+                                taskDetails.classList.add('active');
+                                overlay.classList.add('active');
+                                document.getElementById('close-btn').addEventListener('click', closeTaskDetails);
+                            });
+                    });
+                });
+            }
+
+            // Функция для закрытия модального окна с деталями задачи
+            function closeTaskDetails() {
+                taskDetails.classList.remove('active');
+                overlay.classList.remove('active');
+            }
+
+            // Начальная загрузка задач и заголовков для автодополнения
+            loadTasks();
+            loadAllTaskTitles();
+
+            // Обработчик кнопки "Применить фильтры"
+            applyBtn.addEventListener('click', () => loadTasks(1));
+
+            // Обработчик кнопки "Назад" (предыдущая страница)
+            prevBtn.addEventListener('click', () => {
+                if (currentPage > 1) loadTasks(currentPage - 1);
+            });
+
+            // Обработчик кнопки "Вперёд" (следующая страница)
+            nextBtn.addEventListener('click', () => {
+                const totalPages = parseInt(totalPagesSpan.textContent);
+                if (currentPage < totalPages) loadTasks(currentPage + 1);
+            });
+
+            // Обработчики закрытия модального окна по кнопке и клику на затемнение
+            closeBtn.addEventListener('click', closeTaskDetails);
+            overlay.addEventListener('click', closeTaskDetails);
+        });
+    </script>
+</body>
+</html>

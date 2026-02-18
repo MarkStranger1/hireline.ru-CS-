@@ -1,0 +1,2185 @@
+{
+  "Version": 1,
+  "Hash": "RHd+iojwWBZTdsfdSd6JTzh2xMBrGEz02wrMR2JtW6U=",
+  "Source": "PSP",
+  "BasePath": "_content/PSP",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "PSP\\wwwroot",
+      "Source": "PSP",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\login.css",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "css/login#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lu1t26uy7j",
+      "Integrity": "nSgTkqo+uAcBwpJ0JOqHoEAJiRZvmEfBCf2ZvEkx1YU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\login.css"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\main.css",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "css/main#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2kz1zozf1m",
+      "Integrity": "Qr1fKGTp8FA89WzuvnH+wPnk5ynyYMh0f+MehpmoGog=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\main.css"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\orders.css",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "css/orders#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "b4ocfj0mfq",
+      "Integrity": "GyBkCtuzfzwB9LTiaPdCRXq6sA10nXyv++bemDGaNPE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\orders.css"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\registration.css",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "css/registration#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "94p56mxhlf",
+      "Integrity": "aTzs8VofSBMlxo5oQhWDvn5mFEfeqwqC6IrKMEwsUo4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\registration.css"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\styles.css",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "css/styles#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bq7qua9wh7",
+      "Integrity": "o3+qlsH4UTIgPU3BfM3x+Fh5mW0rA92ev6+E5nCWv3A=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\base\\footer.html",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "html/base/footer#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8t88khmct3",
+      "Integrity": "ZEnFsDVQurqjjJctTfwDqQjovxdabFJVLwMNyko1PHk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\html\\base\\footer.html"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\base\\header_auth.html",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "html/base/header_auth#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0ql8772wp5",
+      "Integrity": "+CKnHwuXmXNcMP15W5935VeqGMzrk+Rd/Y1ODEMzZ1s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\html\\base\\header_auth.html"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\base\\header_unauth.html",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "html/base/header_unauth#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9d65ddnilg",
+      "Integrity": "g9/EPf3F6li783xceUlW0Ag6rp+MeM4K3a3hW7nXXlU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\html\\base\\header_unauth.html"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\login.html",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "html/login#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "a7b66vao83",
+      "Integrity": "yj/XsjGi4MjPHfL1q5Pj8BviZd4q5SUNaNx9GtbcYos=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\html\\login.html"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\orders.html",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "html/orders#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n14qjnmscr",
+      "Integrity": "BVqvLfxhDFjzqiBXts3yVAfXoUjnvIp0w2vVBBc4gpQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\html\\orders.html"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\profile.html",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "html/profile#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3m1e6x71by",
+      "Integrity": "q5kt2ouOqaE4nuHOhwVl8zG+ZfrNVmSiBZKW4cndECg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\html\\profile.html"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\registration.html",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "html/registration#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pqizxwefno",
+      "Integrity": "oSpLoSWr0xFTIpvYaGaNU5z9oWLEKKpYOdRWLK2V7Yg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\html\\registration.html"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\index.html",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ns6hp1osi7",
+      "Integrity": "WeZR+zG/fLToPuymQWb4qDkSI2zpSGPgelvGX32mKCg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\header_footer.js",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "js/header_footer#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zyfbahttf0",
+      "Integrity": "ZZyBmo1jygO+aYynWCfol4BV5OTQ433YdLn1iEH3lis=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\header_footer.js"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\login.js",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "js/login#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "m6870dfm4y",
+      "Integrity": "Lukmzc249LUhQRM1EL1I/Y2ZcCPrSF/p7wrdyTB5DBA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\login.js"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\order.js",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "js/order#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6af2fzvgfz",
+      "Integrity": "Inu3Yx8IIwH/zBN+nYajgM9IK1kSnJUMRqgiU2fnmX8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\order.js"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\order_form.js",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "js/order_form#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5j9ccdtap1",
+      "Integrity": "Qes2b39g95MPnqemtDzRWSXWwmXqoa71KtwZQzPiVic=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\order_form.js"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\profile.js",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "js/profile#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "doa9lwa9td",
+      "Integrity": "TTP97cd3UwEiUz4hPwNBngKoM/h2bh6XbH+FtVCIkho=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\profile.js"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\registration.js",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "js/registration#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qr5cxwymh",
+      "Integrity": "Y7QIJ0rShjOz1efKDdyeuykAtkjLZqBm6X/oLHrC7gU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\registration.js"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\scroll_to_top.js",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "js/scroll_to_top#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3kulzfl6uf",
+      "Integrity": "DQO0JDpfIMOCmTiT6uh72C5u87uIlBQt7rauNGsoW18=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\scroll_to_top.js"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\user.js",
+      "SourceId": "PSP",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\",
+      "BasePath": "_content/PSP",
+      "RelativePath": "js/user#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "frzdeyhbl1",
+      "Integrity": "taPvMAYvPW/tMWVvlhYBHM708S1mrDHd9CmnVVfJRpg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\user.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/login.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\login.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1846"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nSgTkqo+uAcBwpJ0JOqHoEAJiRZvmEfBCf2ZvEkx1YU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:29:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nSgTkqo+uAcBwpJ0JOqHoEAJiRZvmEfBCf2ZvEkx1YU="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.lu1t26uy7j.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\login.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1846"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nSgTkqo+uAcBwpJ0JOqHoEAJiRZvmEfBCf2ZvEkx1YU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:29:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lu1t26uy7j"
+        },
+        {
+          "Name": "label",
+          "Value": "css/login.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nSgTkqo+uAcBwpJ0JOqHoEAJiRZvmEfBCf2ZvEkx1YU="
+        }
+      ]
+    },
+    {
+      "Route": "css/main.2kz1zozf1m.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\main.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1298"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qr1fKGTp8FA89WzuvnH+wPnk5ynyYMh0f+MehpmoGog=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:17:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2kz1zozf1m"
+        },
+        {
+          "Name": "label",
+          "Value": "css/main.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qr1fKGTp8FA89WzuvnH+wPnk5ynyYMh0f+MehpmoGog="
+        }
+      ]
+    },
+    {
+      "Route": "css/main.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\main.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1298"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qr1fKGTp8FA89WzuvnH+wPnk5ynyYMh0f+MehpmoGog=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:17:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qr1fKGTp8FA89WzuvnH+wPnk5ynyYMh0f+MehpmoGog="
+        }
+      ]
+    },
+    {
+      "Route": "css/orders.b4ocfj0mfq.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\orders.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11910"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GyBkCtuzfzwB9LTiaPdCRXq6sA10nXyv++bemDGaNPE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:15:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "b4ocfj0mfq"
+        },
+        {
+          "Name": "label",
+          "Value": "css/orders.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GyBkCtuzfzwB9LTiaPdCRXq6sA10nXyv++bemDGaNPE="
+        }
+      ]
+    },
+    {
+      "Route": "css/orders.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\orders.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11910"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GyBkCtuzfzwB9LTiaPdCRXq6sA10nXyv++bemDGaNPE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:15:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GyBkCtuzfzwB9LTiaPdCRXq6sA10nXyv++bemDGaNPE="
+        }
+      ]
+    },
+    {
+      "Route": "css/registration.94p56mxhlf.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\registration.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1873"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aTzs8VofSBMlxo5oQhWDvn5mFEfeqwqC6IrKMEwsUo4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:28:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "94p56mxhlf"
+        },
+        {
+          "Name": "label",
+          "Value": "css/registration.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aTzs8VofSBMlxo5oQhWDvn5mFEfeqwqC6IrKMEwsUo4="
+        }
+      ]
+    },
+    {
+      "Route": "css/registration.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\registration.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1873"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aTzs8VofSBMlxo5oQhWDvn5mFEfeqwqC6IrKMEwsUo4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:28:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aTzs8VofSBMlxo5oQhWDvn5mFEfeqwqC6IrKMEwsUo4="
+        }
+      ]
+    },
+    {
+      "Route": "css/styles.bq7qua9wh7.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3810"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o3+qlsH4UTIgPU3BfM3x+Fh5mW0rA92ev6+E5nCWv3A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:15:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bq7qua9wh7"
+        },
+        {
+          "Name": "label",
+          "Value": "css/styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-o3+qlsH4UTIgPU3BfM3x+Fh5mW0rA92ev6+E5nCWv3A="
+        }
+      ]
+    },
+    {
+      "Route": "css/styles.css",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\css\\styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3810"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o3+qlsH4UTIgPU3BfM3x+Fh5mW0rA92ev6+E5nCWv3A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:15:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-o3+qlsH4UTIgPU3BfM3x+Fh5mW0rA92ev6+E5nCWv3A="
+        }
+      ]
+    },
+    {
+      "Route": "html/base/footer.8t88khmct3.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\base\\footer.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "650"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZEnFsDVQurqjjJctTfwDqQjovxdabFJVLwMNyko1PHk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 15 Apr 2025 11:56:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8t88khmct3"
+        },
+        {
+          "Name": "label",
+          "Value": "html/base/footer.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZEnFsDVQurqjjJctTfwDqQjovxdabFJVLwMNyko1PHk="
+        }
+      ]
+    },
+    {
+      "Route": "html/base/footer.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\base\\footer.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "650"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZEnFsDVQurqjjJctTfwDqQjovxdabFJVLwMNyko1PHk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 15 Apr 2025 11:56:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZEnFsDVQurqjjJctTfwDqQjovxdabFJVLwMNyko1PHk="
+        }
+      ]
+    },
+    {
+      "Route": "html/base/header_auth.0ql8772wp5.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\base\\header_auth.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "592"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+CKnHwuXmXNcMP15W5935VeqGMzrk+Rd/Y1ODEMzZ1s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 12:23:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0ql8772wp5"
+        },
+        {
+          "Name": "label",
+          "Value": "html/base/header_auth.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+CKnHwuXmXNcMP15W5935VeqGMzrk+Rd/Y1ODEMzZ1s="
+        }
+      ]
+    },
+    {
+      "Route": "html/base/header_auth.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\base\\header_auth.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "592"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+CKnHwuXmXNcMP15W5935VeqGMzrk+Rd/Y1ODEMzZ1s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 12:23:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+CKnHwuXmXNcMP15W5935VeqGMzrk+Rd/Y1ODEMzZ1s="
+        }
+      ]
+    },
+    {
+      "Route": "html/base/header_unauth.9d65ddnilg.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\base\\header_unauth.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "795"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"g9/EPf3F6li783xceUlW0Ag6rp+MeM4K3a3hW7nXXlU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 12:23:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9d65ddnilg"
+        },
+        {
+          "Name": "label",
+          "Value": "html/base/header_unauth.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-g9/EPf3F6li783xceUlW0Ag6rp+MeM4K3a3hW7nXXlU="
+        }
+      ]
+    },
+    {
+      "Route": "html/base/header_unauth.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\base\\header_unauth.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "795"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"g9/EPf3F6li783xceUlW0Ag6rp+MeM4K3a3hW7nXXlU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 12:23:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-g9/EPf3F6li783xceUlW0Ag6rp+MeM4K3a3hW7nXXlU="
+        }
+      ]
+    },
+    {
+      "Route": "html/login.a7b66vao83.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1225"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yj/XsjGi4MjPHfL1q5Pj8BviZd4q5SUNaNx9GtbcYos=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:29:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "a7b66vao83"
+        },
+        {
+          "Name": "label",
+          "Value": "html/login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yj/XsjGi4MjPHfL1q5Pj8BviZd4q5SUNaNx9GtbcYos="
+        }
+      ]
+    },
+    {
+      "Route": "html/login.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1225"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yj/XsjGi4MjPHfL1q5Pj8BviZd4q5SUNaNx9GtbcYos=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:29:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yj/XsjGi4MjPHfL1q5Pj8BviZd4q5SUNaNx9GtbcYos="
+        }
+      ]
+    },
+    {
+      "Route": "html/orders.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\orders.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21549"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BVqvLfxhDFjzqiBXts3yVAfXoUjnvIp0w2vVBBc4gpQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 18 Apr 2025 13:35:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-BVqvLfxhDFjzqiBXts3yVAfXoUjnvIp0w2vVBBc4gpQ="
+        }
+      ]
+    },
+    {
+      "Route": "html/orders.n14qjnmscr.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\orders.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21549"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BVqvLfxhDFjzqiBXts3yVAfXoUjnvIp0w2vVBBc4gpQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 18 Apr 2025 13:35:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n14qjnmscr"
+        },
+        {
+          "Name": "label",
+          "Value": "html/orders.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-BVqvLfxhDFjzqiBXts3yVAfXoUjnvIp0w2vVBBc4gpQ="
+        }
+      ]
+    },
+    {
+      "Route": "html/profile.3m1e6x71by.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\profile.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2570"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"q5kt2ouOqaE4nuHOhwVl8zG+ZfrNVmSiBZKW4cndECg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Mar 2025 03:19:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3m1e6x71by"
+        },
+        {
+          "Name": "label",
+          "Value": "html/profile.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-q5kt2ouOqaE4nuHOhwVl8zG+ZfrNVmSiBZKW4cndECg="
+        }
+      ]
+    },
+    {
+      "Route": "html/profile.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\profile.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2570"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"q5kt2ouOqaE4nuHOhwVl8zG+ZfrNVmSiBZKW4cndECg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 22 Mar 2025 03:19:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-q5kt2ouOqaE4nuHOhwVl8zG+ZfrNVmSiBZKW4cndECg="
+        }
+      ]
+    },
+    {
+      "Route": "html/registration.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\registration.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2120"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oSpLoSWr0xFTIpvYaGaNU5z9oWLEKKpYOdRWLK2V7Yg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:29:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-oSpLoSWr0xFTIpvYaGaNU5z9oWLEKKpYOdRWLK2V7Yg="
+        }
+      ]
+    },
+    {
+      "Route": "html/registration.pqizxwefno.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\html\\registration.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2120"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oSpLoSWr0xFTIpvYaGaNU5z9oWLEKKpYOdRWLK2V7Yg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 16 Apr 2025 17:29:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pqizxwefno"
+        },
+        {
+          "Name": "label",
+          "Value": "html/registration.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-oSpLoSWr0xFTIpvYaGaNU5z9oWLEKKpYOdRWLK2V7Yg="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6848"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WeZR+zG/fLToPuymQWb4qDkSI2zpSGPgelvGX32mKCg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 18 Apr 2025 10:01:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-WeZR+zG/fLToPuymQWb4qDkSI2zpSGPgelvGX32mKCg="
+        }
+      ]
+    },
+    {
+      "Route": "index.ns6hp1osi7.html",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6848"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WeZR+zG/fLToPuymQWb4qDkSI2zpSGPgelvGX32mKCg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 18 Apr 2025 10:01:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ns6hp1osi7"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-WeZR+zG/fLToPuymQWb4qDkSI2zpSGPgelvGX32mKCg="
+        }
+      ]
+    },
+    {
+      "Route": "js/header_footer.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\header_footer.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2435"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZZyBmo1jygO+aYynWCfol4BV5OTQ433YdLn1iEH3lis=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:22:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZZyBmo1jygO+aYynWCfol4BV5OTQ433YdLn1iEH3lis="
+        }
+      ]
+    },
+    {
+      "Route": "js/header_footer.zyfbahttf0.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\header_footer.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2435"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZZyBmo1jygO+aYynWCfol4BV5OTQ433YdLn1iEH3lis=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:22:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zyfbahttf0"
+        },
+        {
+          "Name": "label",
+          "Value": "js/header_footer.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZZyBmo1jygO+aYynWCfol4BV5OTQ433YdLn1iEH3lis="
+        }
+      ]
+    },
+    {
+      "Route": "js/login.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\login.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2154"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Lukmzc249LUhQRM1EL1I/Y2ZcCPrSF/p7wrdyTB5DBA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:23:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Lukmzc249LUhQRM1EL1I/Y2ZcCPrSF/p7wrdyTB5DBA="
+        }
+      ]
+    },
+    {
+      "Route": "js/login.m6870dfm4y.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\login.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2154"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Lukmzc249LUhQRM1EL1I/Y2ZcCPrSF/p7wrdyTB5DBA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:23:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "m6870dfm4y"
+        },
+        {
+          "Name": "label",
+          "Value": "js/login.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Lukmzc249LUhQRM1EL1I/Y2ZcCPrSF/p7wrdyTB5DBA="
+        }
+      ]
+    },
+    {
+      "Route": "js/order.6af2fzvgfz.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\order.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5258"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Inu3Yx8IIwH/zBN+nYajgM9IK1kSnJUMRqgiU2fnmX8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:24:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6af2fzvgfz"
+        },
+        {
+          "Name": "label",
+          "Value": "js/order.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Inu3Yx8IIwH/zBN+nYajgM9IK1kSnJUMRqgiU2fnmX8="
+        }
+      ]
+    },
+    {
+      "Route": "js/order.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\order.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5258"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Inu3Yx8IIwH/zBN+nYajgM9IK1kSnJUMRqgiU2fnmX8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:24:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Inu3Yx8IIwH/zBN+nYajgM9IK1kSnJUMRqgiU2fnmX8="
+        }
+      ]
+    },
+    {
+      "Route": "js/order_form.5j9ccdtap1.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\order_form.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18533"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qes2b39g95MPnqemtDzRWSXWwmXqoa71KtwZQzPiVic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:32:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5j9ccdtap1"
+        },
+        {
+          "Name": "label",
+          "Value": "js/order_form.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qes2b39g95MPnqemtDzRWSXWwmXqoa71KtwZQzPiVic="
+        }
+      ]
+    },
+    {
+      "Route": "js/order_form.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\order_form.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18533"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qes2b39g95MPnqemtDzRWSXWwmXqoa71KtwZQzPiVic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:32:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qes2b39g95MPnqemtDzRWSXWwmXqoa71KtwZQzPiVic="
+        }
+      ]
+    },
+    {
+      "Route": "js/profile.doa9lwa9td.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\profile.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4192"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TTP97cd3UwEiUz4hPwNBngKoM/h2bh6XbH+FtVCIkho=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:33:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "doa9lwa9td"
+        },
+        {
+          "Name": "label",
+          "Value": "js/profile.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TTP97cd3UwEiUz4hPwNBngKoM/h2bh6XbH+FtVCIkho="
+        }
+      ]
+    },
+    {
+      "Route": "js/profile.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\profile.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4192"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TTP97cd3UwEiUz4hPwNBngKoM/h2bh6XbH+FtVCIkho=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:33:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TTP97cd3UwEiUz4hPwNBngKoM/h2bh6XbH+FtVCIkho="
+        }
+      ]
+    },
+    {
+      "Route": "js/registration.5qr5cxwymh.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\registration.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3832"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y7QIJ0rShjOz1efKDdyeuykAtkjLZqBm6X/oLHrC7gU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:33:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qr5cxwymh"
+        },
+        {
+          "Name": "label",
+          "Value": "js/registration.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y7QIJ0rShjOz1efKDdyeuykAtkjLZqBm6X/oLHrC7gU="
+        }
+      ]
+    },
+    {
+      "Route": "js/registration.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\registration.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3832"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y7QIJ0rShjOz1efKDdyeuykAtkjLZqBm6X/oLHrC7gU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:33:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y7QIJ0rShjOz1efKDdyeuykAtkjLZqBm6X/oLHrC7gU="
+        }
+      ]
+    },
+    {
+      "Route": "js/scroll_to_top.3kulzfl6uf.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\scroll_to_top.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DQO0JDpfIMOCmTiT6uh72C5u87uIlBQt7rauNGsoW18=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:34:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3kulzfl6uf"
+        },
+        {
+          "Name": "label",
+          "Value": "js/scroll_to_top.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DQO0JDpfIMOCmTiT6uh72C5u87uIlBQt7rauNGsoW18="
+        }
+      ]
+    },
+    {
+      "Route": "js/scroll_to_top.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\scroll_to_top.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DQO0JDpfIMOCmTiT6uh72C5u87uIlBQt7rauNGsoW18=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:34:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DQO0JDpfIMOCmTiT6uh72C5u87uIlBQt7rauNGsoW18="
+        }
+      ]
+    },
+    {
+      "Route": "js/user.frzdeyhbl1.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\user.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1478"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"taPvMAYvPW/tMWVvlhYBHM708S1mrDHd9CmnVVfJRpg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:34:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "frzdeyhbl1"
+        },
+        {
+          "Name": "label",
+          "Value": "js/user.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-taPvMAYvPW/tMWVvlhYBHM708S1mrDHd9CmnVVfJRpg="
+        }
+      ]
+    },
+    {
+      "Route": "js/user.js",
+      "AssetFile": "C:\\Users\\User\\Desktop\\Файлы\\Учеба\\Универ\\8 семестр\\Программирование сетевых приложений\\PSP\\PSP\\wwwroot\\js\\user.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1478"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"taPvMAYvPW/tMWVvlhYBHM708S1mrDHd9CmnVVfJRpg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 17 Apr 2025 16:34:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-taPvMAYvPW/tMWVvlhYBHM708S1mrDHd9CmnVVfJRpg="
+        }
+      ]
+    }
+  ]
+}

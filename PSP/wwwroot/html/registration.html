@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HireLine - регистрация</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="../css/registration.css">
+</head>
+<body>
+    <div class="container">
+        <div class="register-main">
+            <h2>HireLine</h2>
+            <h3>Заполните форму для регистрации</h3>
+            <form id="registerForm" class="form-container">
+                <input type="text" name="first_name" placeholder="Имя" required>
+                <div class="error-message" id="first-name-error"></div>
+                <input type="text" name="last_name" placeholder="Фамилия" required>
+                <div class="error-message" id="last-name-error"></div>
+                <input type="text" name="patronymic" placeholder="Отчество" required>
+                <div class="error-message" id="patronymic-error"></div>
+                <input type="email" name="email" placeholder="Почта" required>
+                <div class="error-message" id="email-error"></div>
+                <input type="password" name="password" placeholder="Пароль" required>
+                <div class="error-message" id="password-error"></div>
+                <input type="password" name="confirm_password" placeholder="Повтор пароля" required>
+                <div class="error-message" id="confirm-password-error"></div>
+                <p>Продолжая, вы соглашаетесь с условиями политики конфиденциальности</p>
+                <button type="submit">Зарегистрироваться</button>
+                <a href="login.html" class="register-link">Уже есть аккаунт?</a>
+            </form>
+            <div id="responseMessage"></div>
+        </div>
+    </div>
+    <script src="/js/registration.js"></script>
+</body>
+</html>

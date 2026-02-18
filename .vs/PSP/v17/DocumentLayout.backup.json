@@ -1,0 +1,396 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\models\\keyskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\models\\keyskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\models\\usertaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\models\\usertaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\js\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\js\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\js\\scroll_to_top.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\js\\scroll_to_top.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\js\\registration.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\js\\registration.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\js\\profile.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\js\\profile.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\js\\order_form.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\js\\order_form.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\js\\order.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\js\\order.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\js\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\js\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\js\\header_footer.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\js\\header_footer.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\html\\registration.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\html\\registration.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\html\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\html\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\html\\orders.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\html\\orders.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\html\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\html\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\html\\base\\header_unauth.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\html\\base\\header_unauth.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\html\\base\\header_auth.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\html\\base\\header_auth.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|d:\\\u0444\u0430\u0439\u043B\u044B\\\u0443\u0447\u0435\u0431\u0430\\\u0443\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\psp\\psp\\wwwroot\\html\\base\\footer.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F21B514D-B3D7-403A-B0DD-FAA93EA7A33F}|PSP\\PSP.csproj|solutionrelative:psp\\wwwroot\\html\\base\\footer.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 524,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\appsettings.json",
+              "RelativeDocumentMoniker": "PSP\\appsettings.json",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\appsettings.json",
+              "RelativeToolTip": "PSP\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-09T15:08:42.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Program.cs",
+              "RelativeDocumentMoniker": "PSP\\Program.cs",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Program.cs",
+              "RelativeToolTip": "PSP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:08:36.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserTaskDto.cs",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Models\\UserTaskDto.cs",
+              "RelativeDocumentMoniker": "PSP\\Models\\UserTaskDto.cs",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Models\\UserTaskDto.cs",
+              "RelativeToolTip": "PSP\\Models\\UserTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:08:31.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Task.cs",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "PSP\\Models\\Task.cs",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Models\\Task.cs",
+              "RelativeToolTip": "PSP\\Models\\Task.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:08:26.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KeySkill.cs",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Models\\KeySkill.cs",
+              "RelativeDocumentMoniker": "PSP\\Models\\KeySkill.cs",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Models\\KeySkill.cs",
+              "RelativeToolTip": "PSP\\Models\\KeySkill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:08:25.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "PSP\\Models\\Category.cs",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Models\\Category.cs",
+              "RelativeToolTip": "PSP\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:08:24.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PSP\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "PSP\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:07:50.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "PSP\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "PSP\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T15:07:39.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "user.js",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\user.js",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\js\\user.js",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\user.js",
+              "RelativeToolTip": "PSP\\wwwroot\\js\\user.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-09T15:07:31.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "scroll_to_top.js",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\scroll_to_top.js",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\js\\scroll_to_top.js",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\scroll_to_top.js",
+              "RelativeToolTip": "PSP\\wwwroot\\js\\scroll_to_top.js",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-09T15:07:30.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "registration.js",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\registration.js",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\js\\registration.js",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\registration.js",
+              "RelativeToolTip": "PSP\\wwwroot\\js\\registration.js",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-09T15:07:28.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "profile.js",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\profile.js",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\js\\profile.js",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\profile.js",
+              "RelativeToolTip": "PSP\\wwwroot\\js\\profile.js",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-09T15:07:27.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "order_form.js",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\order_form.js",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\js\\order_form.js",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\order_form.js",
+              "RelativeToolTip": "PSP\\wwwroot\\js\\order_form.js",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-09T15:07:22.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "order.js",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\order.js",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\js\\order.js",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\order.js",
+              "RelativeToolTip": "PSP\\wwwroot\\js\\order.js",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-09T15:07:12.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "login.js",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\login.js",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\js\\login.js",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\login.js",
+              "RelativeToolTip": "PSP\\wwwroot\\js\\login.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-09T15:07:10.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "header_footer.js",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\header_footer.js",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\js\\header_footer.js",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\js\\header_footer.js",
+              "RelativeToolTip": "PSP\\wwwroot\\js\\header_footer.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-09T15:07:07.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "registration.html",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\registration.html",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\html\\registration.html",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\registration.html",
+              "RelativeToolTip": "PSP\\wwwroot\\html\\registration.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-09T15:07:01.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "profile.html",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\profile.html",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\html\\profile.html",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\profile.html",
+              "RelativeToolTip": "PSP\\wwwroot\\html\\profile.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-09T15:06:59.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "orders.html",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\orders.html",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\html\\orders.html",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\orders.html",
+              "RelativeToolTip": "PSP\\wwwroot\\html\\orders.html",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-09T15:06:42.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "login.html",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\login.html",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\html\\login.html",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\login.html",
+              "RelativeToolTip": "PSP\\wwwroot\\html\\login.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-09T15:06:41.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "header_unauth.html",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\base\\header_unauth.html",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\html\\base\\header_unauth.html",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\base\\header_unauth.html",
+              "RelativeToolTip": "PSP\\wwwroot\\html\\base\\header_unauth.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-09T15:06:40.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "header_auth.html",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\base\\header_auth.html",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\html\\base\\header_auth.html",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\base\\header_auth.html",
+              "RelativeToolTip": "PSP\\wwwroot\\html\\base\\header_auth.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-09T15:06:40.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "footer.html",
+              "DocumentMoniker": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\base\\footer.html",
+              "RelativeDocumentMoniker": "PSP\\wwwroot\\html\\base\\footer.html",
+              "ToolTip": "D:\\\u0424\u0430\u0439\u043B\u044B\\\u0423\u0447\u0435\u0431\u0430\\\u0423\u043D\u0438\u0432\u0435\u0440\\8 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0441\u0435\u0442\u0435\u0432\u044B\u0445 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0439\\PSP\\PSP\\wwwroot\\html\\base\\footer.html",
+              "RelativeToolTip": "PSP\\wwwroot\\html\\base\\footer.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-05-09T15:06:39.585Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

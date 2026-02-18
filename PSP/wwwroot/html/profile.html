@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Профиль фрилансера | AWORKYOU</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div id="header"></div>
+    <main>
+        <section class="profile-component">
+            <div class="profile-info">
+                <img alt="Photo" height="60" width="60"/>
+                <div>
+                    <div class="first_name">Антонина Сергеева</div>
+                    <div class="specialization">Illustrator</div>
+                </div>
+            </div>
+            <div class="tabs">
+                <a class="active" href="#">Обo мне</a>
+                <a href="#">Мои отклики (6)</a>
+                <a href="#">Портфолио (7)</a>
+            </div>
+        </section>
+        <section class="profile-component">
+            <div class="profile-details">
+                <h3>Опыт работы</h3>
+                <p>менее 1 года.</p>
+                <h3>Описание</h3>
+                <p>Опыт работы менее года. В свободное время рисую портреты друзей и животных. Увлекаюсь танцами. Постоянно совершенствую свои навыки и прохожу тренинги у именитых иллюстраторов России и СНГ.</p>
+                <h3>Ключевые навыки</h3>
+                <div class="skills">
+                    <div class="skill">Дизайн</div>
+                    <div class="skill">Дизайн</div>
+                    <div class="skill">Дизайн</div>
+                    <div class="skill">Дизайн</div>
+                    <div class="skill">Дизайн</div>
+                </div>
+            </div>
+            <button id="logoutButton" class="logout-button">Выйти</button>
+            <button
+                class="logout-button"
+                onclick="window.location.href='./about_project.html';"
+            >О проекте</button>
+        </section>
+    </main>
+    <div id="footer"></div>
+    <script type="module" src="/js/profile.js"></script>
+    <script type="module" src="/js/header_footer.js"></script>
+</body>
+</html>
